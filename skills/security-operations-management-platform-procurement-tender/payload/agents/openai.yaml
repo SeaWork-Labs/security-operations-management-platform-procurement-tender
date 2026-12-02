@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "安全运营管理平台采购招投标商机"
+display_name_en: "Security Operations Management Platform Procurement Tenders"
+short_description: "安全运营管理平台采购商机查询与原文核验"
+description: "查询安全运营管理平台采购招投标线索，核验安全业务领域、平台对象与采购范围，区分单纯服务和设备采购。"
+default_prompt: "使用 $security-operations-management-platform-procurement-tender 查询安全运营管理平台采购招投标商机，说明证据和待核验事项。"
+examples_zh:
+- "查询近30天安全运营管理平台采购招投标商机，先展示第一页并说明待核验事项。"
+- "核验我提供的安全运营管理平台采购公告，整理采购范围、交付期限和资格要求。"
+- "分析安全运营管理平台采购招中标情况，说明样本覆盖、采购范围与金额口径。"
+examples_en:
+- "Find recent security operations management platform procurement tenders, starting with page one and noting unverified details."
+- "Review my security operations management platform procurement notice for scope, delivery period and eligibility requirements."
+- "Analyze security operations management platform procurement tenders and awards, explaining sample coverage, procurement scope and amount definitions."
+interface:
+  display_name: "安全运营管理平台采购招投标商机"
+  short_description: "安全运营管理平台采购商机查询与原文核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $security-operations-management-platform-procurement-tender 查询安全运营管理平台采购招投标商机，说明证据和待核验事项。"
